@@ -68,3 +68,8 @@ Implement an 8D quality system with:
 - All critical quality issues have 8D within 48 hours
 - 100% root cause identification rate
 - Zero repeat issues within 90 days for closed 8Ds
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Quality/ProjectDcs/UC/UC-QC-001-manage-8d.md`
+**Tests:** UAT-QC-001

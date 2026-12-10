@@ -40,3 +40,8 @@ The system SHALL allow authorized users to create a new 8D quality report with i
 | AC-02 | Status defaults to 'Open' | UT-QC-001-001-002 |
 | AC-03 | Team can be assigned | UT-QC-001-001-003 |
 | AC-04 | Problem description required | UT-QC-001-001-004 |
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Quality/ProjectDcs/UC/UC-QC-001-manage-8d.md`
+**Tests:** UAT-QC-001

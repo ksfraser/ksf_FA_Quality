@@ -1,5 +1,7 @@
 # UAT-QC-001: Quality 8D System - User Acceptance Test
 
+@BABOK Related: UC-QC-001, BR-QC-001, FR-QC-001-001, FR-QC-001-002
+
 ## Version
 1.0.0
 

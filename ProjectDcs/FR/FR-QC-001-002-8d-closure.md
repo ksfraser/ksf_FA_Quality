@@ -40,3 +40,8 @@ The system SHALL allow closure of an 8D report only when all disciplines (D1-D8)
 | AC-01 | Cannot close incomplete 8D | UT-QC-001-002-001 |
 | AC-02 | Closure date recorded | UT-QC-001-002-002 |
 | AC-03 | Closed 8D is read-only | UT-QC-001-002-003 |
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Quality/ProjectDcs/UC/UC-QC-001-manage-8d.md`
+**Tests:** UAT-QC-001

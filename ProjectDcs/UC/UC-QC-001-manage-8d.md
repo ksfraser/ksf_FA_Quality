@@ -1,5 +1,7 @@
 # UC-QC-001: Manage 8D Quality Reports
 
+@BABOK Related: UC-QC-001, FR-QC-001-001, FR-QC-001-002
+
 ## Version
 1.0.0
 
@@ -62,3 +64,10 @@ Quality issue identified (customer complaint, internal defect, audit finding)
 
 ### Related FR
 FR-QC-001-001, FR-QC-001-002
+
+## Relationships
+
+**Parent:** `ksf_FA_Quality/ProjectDcs/BR/BR-QC-001-quality-8d-system.md`
+**Children:** _none_
+**Requirements covered:** FR-QC-001-001, FR-QC-001-002
+**Tests:** UAT-QC-001

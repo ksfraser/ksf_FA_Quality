@@ -1,5 +1,7 @@
 # UAT-QC-002-amdec: AMDEC/FMEA System - User Acceptance Test
 
+@BABOK Related: UC-QC-002, BR-QC-002, FR-QC-002-001, FR-QC-002-002, FR-QC-002-003, FR-QC-002-004, FR-QC-002-005, FR-QC-002-006
+
 ## Version
 1.0.0
 

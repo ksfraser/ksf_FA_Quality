@@ -49,3 +49,8 @@ produce false pass/fail decisions. FA has no way to:
 - FR-QC-003-002: Calibration scheduling
 - FR-QC-003-003: Calibration recording
 - FR-QC-003-004: Alert system
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Quality/ProjectDcs/UC/UC-QC-003-manage-calibration.md`
+**Tests:** UAT-QC-003, UT-QC-003-001-001

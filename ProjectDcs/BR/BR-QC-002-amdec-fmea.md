@@ -60,3 +60,8 @@ solving, but AMDEC enables preventive quality planning.
 ### WebErpMesv2 Reference
 
 See `database/migrations/2024_07_17_211835_create_quality_amdecs_table.php`
+
+## Relationships
+
+**Use Cases:** `ksf_FA_Quality/ProjectDcs/UC/UC-QC-002-manage-amdec.md`
+**Tests:** UAT-QC-002, UT-QC-002-001-001
